@@ -138,7 +138,7 @@ const R=[
 ];
 let f="all",q="";
 function render(){
- const list=R.filter(r=>(f==="all"||r.f===f)&&(!q||(r.n+" "+r.c+" "+r.a+" "+r.v).toLowerCase().includes(q)));
+ const list=R.filter(r=>(f==="all"||r.f===f)&&(!q||(r.n+" "+r.c+" "+r.t+" "+r.a+" "+r.v).toLowerCase().includes(q)));
  document.getElementById("count").textContent=list.length+" of 38 resources — last verified Nov 2026";
  document.getElementById("grid").innerHTML=list.map(r=>`<article class="card"><div class="cat">${r.c}</div><h2><a href="${r.u}" target="_blank" rel="noopener">${r.n}</a></h2><p class="free">${r.t} · ${r.a}</p><p class="meta">${r.l}</p><p class="meta"><b>Best for:</b> ${r.v}</p><p class="meta">${r.s} · ${r.k}<br>${r.g}<br>${r.e}</p><div class="visit"><a href="${r.u}" target="_blank" rel="noopener">Visit official site →</a></div><div class="verified">Last verified Nov 2026 · Re-check official pricing before signup</div></article>`).join("")||"<p>No matches. Try another search.</p>";
 }
